@@ -1,0 +1,9 @@
+# Example CODEOWNERS. Copy to .github/CODEOWNERS and adjust.
+# Format: <path-pattern> @<github-user-or-team>
+
+*                           @rajatsingh004
+/app/                       @rajatsingh004
+/terraform/                 @rajatsingh004
+/monitoring/                @rajatsingh004
+/.github/workflows/         @rajatsingh004
+/docs/                      @rajatsingh004
